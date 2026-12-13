@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Повідомити про помилку | UA Hub Germany</title>
+<meta name="description" content="Форма, щоб повідомити про помилку або застарілу інформацію на UA Hub Germany. Готує лист, який ви надсилаєте самі.">
+<link rel="canonical" href="https://maria111111111111111.github.io/ukranian.hub.germany/feedback.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Повідомити про помилку">
+<meta property="og:description" content="Форма, щоб повідомити про помилку або застарілу інформацію на UA Hub Germany. Готує лист, який ви надсилаєте самі.">
+<meta property="og:url" content="https://maria111111111111111.github.io/ukranian.hub.germany/feedback.html">
+<meta property="og:locale" content="uk_UA">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<!-- shared:head -->
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#12213F">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<script src="js/site.js" defer></script>
+<!-- /shared:head -->
+</head>
+<body data-page="feedback">
+<a class="skip-link" href="#main">Перейти до основного контенту</a>
+<!-- shared:header -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="UA Hub Germany — на головну"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="M14.8 9.2l-1.6 4.5-4.5 1.6 1.6-4.5z" fill="#EFA23A" stroke="#EFA23A"/></svg></span> UA Hub Germany</a>
+    <nav class="main-nav" aria-label="Головна навігація"><a href="guides.html">Гайди</a><a href="plan.html">Мій план</a><a href="index.html#categories">Категорії</a><a href="about.html">Про проєкт</a><a class="btn btn-amber" href="index.html#categories">Знайти ресурс</a></nav>
+    <div class="header-actions">
+      <button class="menu-btn" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Відкрити меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Мобільна навігація"><div><div class="mobile-nav-inner"><a href="guides.html">Гайди</a><a href="plan.html">Мій план</a><a href="index.html#categories">Категорії</a><a href="about.html">Про проєкт</a><a class="btn btn-amber btn-block" href="index.html#categories">Знайти ресурс</a></div></div></nav>
+</header>
+<!-- /shared:header -->
+
+<main id="main">
+  <div class="container breadcrumbs"><a href="index.html">Головна</a> / Повідомити про помилку</div>
+
+  <section class="hero" style="padding-bottom:1rem;">
+    <div class="container">
+      <div class="editorial-hero hero-inner">
+        <h1>Повідомити про помилку</h1>
+        <p class="lead">Знайшли застарілу інформацію, посилання, що не відкривається, або неточність? Заповніть форму: вона підготує лист, який ви надішлете зі своєї пошти. Сайт нічого не надсилає сам.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container prose">
+      <noscript><p class="guide-callout is-warn">Для форми потрібен JavaScript. Без нього напишіть листа на <a href="mailto:ukrainians.in.nrw.help@gmail.com">ukrainians.in.nrw.help@gmail.com</a>: вкажіть сторінку, що не так і, якщо можете, посилання на офіційне джерело.</p></noscript>
+      <form id="feedback-form" class="plan-form feedback-form" data-email="ukrainians.in.nrw.help@gmail.com" novalidate>
+        <fieldset><legend>1. Що сталося?</legend>
+          <label class="plan-opt"><input type="radio" name="type" value="outdated" checked> Застаріла або неточна інформація</label>
+          <label class="plan-opt"><input type="radio" name="type" value="link"> Посилання не відкривається</label>
+          <label class="plan-opt"><input type="radio" name="type" value="text"> Помилка в тексті</label>
+          <label class="plan-opt"><input type="radio" name="type" value="suggest"> Пропоную ресурс або тему</label>
+          <label class="plan-opt"><input type="radio" name="type" value="other"> Інше</label>
+        </fieldset>
+        <div class="fb-field"><label for="fb-page"><strong>2. Сторінка або ресурс</strong></label>
+          <input id="fb-page" name="page" type="text" maxlength="200" autocomplete="off" placeholder="Наприклад: guide-anmeldung.html або назва ресурсу"></div>
+        <div class="fb-field"><label for="fb-message"><strong>3. Що не так?</strong></label>
+          <textarea id="fb-message" name="message" rows="6" maxlength="1500" required aria-describedby="fb-message-hint"></textarea>
+          <span id="fb-message-hint" class="text-small">Що написано на сайті й що, на вашу думку, правильно.</span></div>
+        <div class="fb-field"><label for="fb-source"><strong>4. Посилання на офіційне джерело</strong> (необов’язково)</label>
+          <input id="fb-source" name="source" type="url" maxlength="300" autocomplete="off" placeholder="https://"></div>
+        <div class="fb-field"><label for="fb-reply"><strong>5. Ваш e-mail для відповіді</strong> (необов’язково)</label>
+          <input id="fb-reply" name="reply" type="email" maxlength="120" autocomplete="email">
+          <span class="text-small">Лише якщо хочете отримати відповідь.</span></div>
+        <div class="guide-callout is-warn"><strong>Не пишіть тут особисте</strong>
+          <p>Паспортні дані, номери справ, адреси проживання. Нам вони не потрібні.</p></div>
+        <p id="feedback-error" class="plan-error" role="alert"></p>
+        <button type="submit" class="btn btn-amber">Підготувати лист</button>
+      </form>
+
+      <div id="feedback-result" class="plan-result" hidden>
+        <h2 id="feedback-result-title" tabindex="-1">Лист підготовлено</h2>
+        <p>Ось що буде в листі. Перевірте текст. Він ще нікуди не надіслано: його надсилаєте ви зі своєї пошти.</p>
+        <textarea id="fb-preview" rows="12" readonly aria-label="Текст листа"></textarea>
+        <p class="plan-actions"><a id="fb-mailto" class="btn btn-amber" href="#">Відкрити поштову програму</a><button type="button" id="fb-copy" class="btn btn-outline">Копіювати текст</button></p>
+        <p class="text-small" id="fb-fallback">Якщо поштова програма не відкрилася (наприклад, ви користуєтеся поштою в браузері), натисніть «Копіювати текст» і надішліть його на <strong id="fb-address"></strong>.</p>
+        <p id="fb-status" class="text-small" role="status"></p>
+      </div>
+      <p class="text-small">Як ми обробляємо листи: <a href="datenschutz.html">політика конфіденційності</a>. Інші способи зв’язку: <a href="contact.html">контакти</a>.</p>
+    </div>
+  </section>
+</main>
+
+<!-- shared:footer -->
+<footer class="site-footer">
+  <div class="container footer-top">
+    <div>
+      <div class="footer-brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="M14.8 9.2l-1.6 4.5-4.5 1.6 1.6-4.5z" fill="#EFA23A" stroke="#EFA23A"/></svg></span> UA Hub Germany</div>
+      <span class="footer-pilot"><span style="color:#EFA23A;display:inline-flex;"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg></span> NRW</span>
+    </div>
+    <div><h4>Категорії</h4><ul class="footer-links"><li><a href="deutsch.html">Німецька мова</a></li><li><a href="arbeit.html">Робота</a></li><li><a href="volunteering.html">Волонтерство</a></li><li><a href="communities.html">Спільноти</a></li><li><a href="free-courses.html">Курси та можливості</a></li></ul></div>
+    <div><h4>Гайди</h4><ul class="footer-links"><li><a href="guides.html">Усі гайди</a></li><li><a href="plan.html">Мій план (чекліст)</a></li><li><a href="woerterbuch.html">Словник і фрази</a></li><li><a href="scam.html">Захист від шахраїв</a></li><li><a href="guide-anmeldung.html">Anmeldung (реєстрація адреси)</a></li><li><a href="guide-jobcenter.html">Jobcenter і виплати</a></li><li><a href="guide-integrationskurs.html">Інтеграційний курс</a></li><li><a href="guide-anerkennung.html">Визнання диплома</a></li><li><a href="guide-jobsuche.html">Пошук роботи</a></li></ul></div>
+    <div><h4>Про нас</h4><ul class="footer-links"><li><a href="about.html">Про проєкт</a></li><li><a href="contact.html">Контакти</a></li><li><a href="feedback.html">Повідомити про помилку</a></li><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Конфіденційність (Datenschutz)</a></li></ul></div>
+  </div>
+  <div class="container footer-bottom">
+    <p>UA Hub Germany — незалежний інформаційний ресурс. Не є державною установою.</p>
+    <p>© <span id="footer-year"></span> UA Hub Germany</p>
+  </div>
+</footer>
+<!-- /shared:footer -->
+
+<script src="js/resources.js"></script>
+<script src="js/search.js"></script>
+<script src="js/main.js"></script>
+<script src="js/feedback.js"></script>
+</body>
+</html>
