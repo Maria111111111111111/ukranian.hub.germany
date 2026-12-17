@@ -37,20 +37,20 @@ const PRECACHE = [
   "scam.html",
   "volunteering.html",
   "woerterbuch.html",
-  "css/style.css",
-  "js/feedback.js",
-  "js/main.js",
-  "js/phrases.js",
-  "js/plan.js",
-  "js/resources.js",
-  "js/search.js",
-  "js/site.js",
+  "style.css",
+  "feedback.js",
+  "main.js",
+  "phrases.js",
+  "plan.js",
+  "resources.js",
+  "search.js",
+  "site.js",
   "favicon.svg",
   "manifest.webmanifest",
-  "icons/apple-touch-icon.png",
-  "icons/icon-192.png",
-  "icons/icon-512.png",
-  "icons/icon-maskable-512.png"
+  "apple-touch-icon.png",
+  "icon-192.png",
+  "icon-512.png",
+  "icon-maskable-512.png"
 ];
 // <build-sw:end>
 
