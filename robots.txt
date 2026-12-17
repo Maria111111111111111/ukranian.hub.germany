@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://maria111111111111111.github.io/ukranian.hub.germany/sitemap.xml
+Sitemap: https://maria111111111111111.github.io/ukrainian.hub.germany/sitemap.xml

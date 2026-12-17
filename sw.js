@@ -8,7 +8,7 @@
 "use strict";
 
 // <build-sw:begin>
-const VERSION = "a1501dd117";
+const VERSION = "7d10eb154f";
 const PRECACHE = [
   "./",
   "about.html",
@@ -21,9 +21,14 @@ const PRECACHE = [
   "free-courses.html",
   "guide-anerkennung.html",
   "guide-anmeldung.html",
+  "guide-bank.html",
+  "guide-housing.html",
+  "guide-insurance.html",
   "guide-integrationskurs.html",
   "guide-jobcenter.html",
   "guide-jobsuche.html",
+  "guide-kita-school.html",
+  "guide-status.html",
   "guides.html",
   "impressum.html",
   "index.html",
