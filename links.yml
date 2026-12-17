@@ -1,0 +1,23 @@
+# Щотижнева перевірка зовнішніх посилань. Червоний статус = є побиті адреси (404/410 або домен зник).
+# Попередження (403/429, редирект) не валять запуск: дивіться «Summary» запуску.
+# Скрипт не оновлює lastVerified: дату ставить людина після власної перевірки.
+name: Links
+
+on:
+  schedule:
+    - cron: "17 6 * * 1"   # понеділок, 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/check-links.js
